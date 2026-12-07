@@ -1,6 +1,6 @@
 # Praxisteil: Vorbereitung auf kigs
 
-Dauert ca. 2 Minuten. Bitte **vor dem Seminar** erledigen.
+Dauert ca. 2 Minuten. 
 
 ## 1. JupyterHub öffnen
 
