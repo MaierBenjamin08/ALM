@@ -1,38 +1,38 @@
 # Praxisteil: Vorbereitung auf kigs
-
-Dauert ca. 2 Minuten. 
-
-## 1. JupyterHub öffnen
-
-[Link zum kigs-JupyterHub] öffnen und mit eurem kigs-Account anmelden.
-
-## 2. Umgebung kopieren
-
-Im Launcher auf **Terminal** klicken, diese zwei Zeilen einfügen (Strg+Shift+V) und Enter drücken:
-
+ 
+## 1. Notebook öffnen
+ 
+Diesen Link öffnen und mit eurem kigs-Account anmelden. Das Notebook öffnet sich automatisch.
+ 
+https://im-kigs.oth-regensburg.de/jupyter/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2FMaierBenjamin08%2FALM&urlpath=lab%2Ftree%2FALM%2FALM_PartA_Tokenizers.ipynb&branch=main
+ 
+## 2. Terminal öffnen
+ 
+Oben im Menü auf **File → New → Terminal** klicken.
+ 
+## 3. Umgebung einrichten
+ 
+Diese zwei Zeilen ins Terminal einfügen (Rechtsklick → Paste) und Enter drücken:
+ 
 ```bash
 cp -r /data/home/mab35543/alm-env ~/alm-env
 ~/alm-env/bin/python -m ipykernel install --user --name alm-uebung --display-name "ALM Übung"
 ```
-
-Erscheint `Installed kernelspec alm-uebung`, hat alles geklappt.
-
-## 3. Notebook öffnen
-
-1. Notebook aus dem ELO-Kurs herunterladen und per Drag & Drop links in den JupyterHub-Dateibrowser ziehen.
-2. Seite mit **F5** neu laden und das Notebook öffnen.
-3. Oben rechts muss **ALM Übung** als Kernel stehen. Falls nicht: auf den Kernel-Namen klicken und **ALM Übung** wählen.
-
-## 4. Testen
-
-Erste Code-Zelle mit **Shift+Enter** ausführen. Keine Fehlermeldung = fertig.
-
+ 
+Fertig, wenn `Installed kernelspec alm-uebung` erscheint.
+ 
+## 4. Kernel wählen
+ 
+1. Seite im Browser neu laden.
+2. Zurück zum Notebook-Tab wechseln.
+3. Oben rechts auf den Kernel-Namen klicken und **ALM Übung** wählen.
+ 
+## 5. Notebook durchlaufen lassen
+ 
+Oben im Menü auf **Run → Run All Cells** klicken.
+ 
 ## Probleme?
-
-| Problem | Lösung |
-|---|---|
-| „ALM Übung“ fehlt in der Kernel-Auswahl | Seite nochmal mit F5 neu laden |
-| Fehler mit `numba`, `librosa` oder `No module named …` | Falscher Kernel aktiv: oben rechts **ALM Übung** wählen |
-| `Disk quota exceeded` beim Kopieren | Kein Speicherplatz mehr: bitte melden |
-
-Bitte nichts mit `pip install` installieren, es ist schon alles drin.
+ 
+- **„ALM Übung“ fehlt:** Seite nochmal neu laden.
+- **Fehler mit `numba` oder `No module named …`:** Falscher Kernel. Schritt 4 wiederholen.
+ 
